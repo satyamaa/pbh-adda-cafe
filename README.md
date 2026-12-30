@@ -1,42 +1,17 @@
-# The PBH Adda Café — Website + WhatsApp Ordering
+# The PBH Adda Café — Digital Menu Starter
 
-## Included
-- Premium responsive café homepage and digital menu
-- Menu categories, item photos (image URL), cart and quantity controls
-- Automatic total and WhatsApp order handoff
-- Customer details stored by mobile number and looked up on return
-- Admin dashboard: menu CRUD, orders, status updates, daily and all-time sales
-- Downloadable QR code for the menu
-
-## Run locally
-Requirements: Node.js 20+ and npm.
+## Run locally (Node.js 22)
 ```bash
 npm install
 npm run dev
 ```
-Customer site: http://localhost:5173  
-Admin: http://localhost:5173/admin  
-API: http://localhost:4000
+Open the Vite URL shown in the terminal.
 
-Production:
-```bash
-npm run build
-npm start
-```
-Open http://localhost:4000.
+## Before publishing
+1. Set `CONFIG.whatsappNumber` in `src/App.jsx` to the café WhatsApp number, digits only, with India country code 91.
+2. Change the demo admin PIN (`2468`) in `src/App.jsx`.
+3. Add the exact items, prices, sizes and images for Café Favourites, Quick Food, Chinese, Chai & Bites and Combo Cravings using Admin → Add item. The Pizza entries are seeded from the visible supplied Pizza reference.
+4. This starter currently saves products, customers, cart and orders in browser localStorage. It is a preview/single-browser implementation, not secure multi-device production storage. Before live customer use, connect Supabase (database, storage and authentication) and move admin/order operations to protected server-side endpoints.
 
-## Set WhatsApp number
-Create `.env` in the project root:
-```env
-VITE_WHATSAPP_NUMBER=91XXXXXXXXXX
-```
-Use country code + number, digits only, then restart Vite.
-
-## Before launch
-- The menu currently contains sample placeholder items and prices. Replace them with the approved NEW PBH Adda Café menu in Admin → Menu management.
-- Add genuine item photo URLs in the admin menu editor.
-- Admin login/authentication is not included yet. Protect `/admin` before public deployment.
-- Use persistent disk/database storage on hosting; otherwise SQLite orders can be lost on redeploy.
-- Set the live domain, WhatsApp number, HTTPS, and test order/QR flows.
-- No online payment gateway is connected; customer order is saved and then handed to WhatsApp.
-- Customer lookup is phone-number based; there is no OTP verification.
+## Vercel
+Framework preset: Vite. Build command: `npm run build`. Output directory: `dist`. Node.js: 22.x.
