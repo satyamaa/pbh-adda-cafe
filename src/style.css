@@ -8,3 +8,33 @@
 .coupon{display:flex;gap:8px;margin:12px 0}.coupon input{flex:1;min-width:0}.coupon button{background:#222;color:#fff;border-color:#222}.deliveryNote{font-size:13px;color:#886222;background:#fbf4e6;padding:9px}
 button{transition:background .18s ease,transform .18s ease,opacity .18s ease}button:active{transform:scale(.97)}
 @media(max-width:700px){.addonBox{align-items:stretch}.addonBox button{flex:1}.toast{bottom:18px}}
+
+/* V3.1 mobile ordering refinements */
+.mobileBottomNav{display:none}
+.addMoreBtn{width:100%;padding:13px 14px;margin:8px 0 18px;background:#fff;border:1px solid #242424;color:#171717;font-weight:700;letter-spacing:.2px}
+.suggestions{margin:12px 0 20px}
+.suggestions h3{font:600 22px 'Playfair Display';margin:0 0 3px}
+.suggestions>p{margin:0 0 12px;color:#777;font-size:12px}
+.suggestionCard{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid #eee}
+.suggestionCard img{width:62px;height:58px;border-radius:9px;object-fit:cover}
+.suggestionCard>div{flex:1;min-width:0}
+.suggestionCard b,.suggestionCard small{display:block}
+.suggestionCard small{color:#777;margin-top:4px}
+.suggestionCard button{background:#171717;color:white;border:0;padding:9px 12px;border-radius:4px;font-size:12px}
+@media(max-width:700px){
+ body{padding-bottom:68px}
+ .mobileBottomNav{position:fixed;display:flex;align-items:center;justify-content:space-around;gap:2px;left:0;right:0;bottom:0;z-index:15;height:64px;padding:5px 6px calc(5px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid #ddd;box-shadow:0 -5px 20px #00000012}
+ .mobileBottomNav button{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;background:transparent;border:0;color:#777;font-size:10px;padding:4px 2px}
+ .mobileBottomNav button span{font-size:20px;line-height:21px;color:#222}
+ .mobileBottomNav button.active{color:#9a702f;font-weight:700}
+ .mobileBottomNav button b{display:inline-flex;min-width:16px;height:16px;border-radius:10px;background:#d2a34e;color:#171717;align-items:center;justify-content:center;font-size:10px;padding:0 4px}
+ .cartShade aside{padding-bottom:90px}
+ .toast{bottom:78px}
+}
+
+/* Official café logo */
+header .logo{display:flex;align-items:center;min-width:0}
+header .logo img{display:block;width:76px;height:76px;object-fit:contain;border-radius:8px}
+footer{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap}
+footer img{width:48px;height:48px;object-fit:contain;border-radius:6px}
+@media(max-width:640px){header .logo img{width:54px;height:54px}footer img{width:38px;height:38px}}
