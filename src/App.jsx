@@ -1,7 +1,7 @@
 import React,{useEffect,useMemo,useState}from'react';
 import{Plus,Minus,X,Search,ShoppingBag,Trash2,Pencil,QrCode,MessageCircle,MapPin,Clock}from'lucide-react';
 import QRCode from'qrcode';
-const CONFIG={whatsappNumber:'918601774601',adminPin:'2468',deliveryFee:20};
+const CONFIG={whatsappNumber:'8601774601',adminPin:'2468',deliveryFee:20};
 const seed=[
 ['Onion Cheese Pizza','Single Topping Range','Onion, Cheese, Sauce',[89,139,219]],
 ['Corn Cheese Pizza','Single Topping Range','Corn, Cheese, Sauce',[89,139,219]],
