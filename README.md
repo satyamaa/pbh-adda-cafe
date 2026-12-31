@@ -33,3 +33,13 @@ npm run dev
 - Output directory: `dist`
 - Node.js: 22.x
 - `vercel.json` includes an SPA rewrite so `/admin` resolves to the app.
+
+
+## V3.1 mobile UX update
+- Fixed mobile bottom navigation: Home, Menu, Our Story and Cart.
+- Checkout mode defaults to Delivery for new customers; Delivery option is shown first.
+- Delivery fee remains a flat ₹20 per order.
+- Cart includes a Suggested Items section with quick add buttons.
+- Cart includes a prominent Add More Items action that returns to the menu while preserving the cart.
+- Existing black/white/warm-gold theme and existing V3 functionality are retained.
+\n\n## V3.2 Logo update\n- Added the official The PBH Adda Café logo to the header and footer.\n- Set the same logo as the browser favicon.\n
