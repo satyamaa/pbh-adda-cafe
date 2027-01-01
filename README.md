@@ -42,4 +42,25 @@ npm run dev
 - Cart includes a Suggested Items section with quick add buttons.
 - Cart includes a prominent Add More Items action that returns to the menu while preserving the cart.
 - Existing black/white/warm-gold theme and existing V3 functionality are retained.
-\n\n## V3.2 Logo update\n- Added the official The PBH Adda Café logo to the header and footer.\n- Set the same logo as the browser favicon.\n
+\n\n## V3.3 Logo update\n- Added the official The PBH Adda Café logo to the header and footer.\n- Set the same logo as the browser favicon.\n
+
+## V4.0 update
+- Admin category management and product-wise delivery/takeaway switches.
+- Daily/7-day/30-day sales summaries and CSV order export.
+- Customer order history, repeat-last-order action and Adda Points.
+- Admin-managed percentage/flat coupon rules.
+- Table list, table status and individual table QR generation.
+- Existing café logo and WhatsApp number retained.
+
+Important: this version continues to use browser localStorage for demo/pilot data. It is not a secure multi-device production backend. Orders, customer records, loyalty balances, coupons and admin PIN require a hosted database and server-side authentication before public production use.
+
+
+## V4.1 Supabase connection setup
+This build includes the Supabase JS client and a client configuration module.
+Set these environment variables in Vercel (and locally in a private .env file):
+- VITE_SUPABASE_URL
+- VITE_SUPABASE_ANON_KEY
+
+Use the Project URL and publishable/anon key only. Never put a service_role or secret key in the browser.
+Run `supabase-policies-v4.1.sql` in the Supabase SQL Editor after the base schema.
+The current V4 app still retains localStorage as its working data store; this V4.1 package prepares the secure client connection and policy layer. The full app data migration and admin authentication are a separate integration step, not yet completed. Do not treat this as fully database-backed or production-ready.
